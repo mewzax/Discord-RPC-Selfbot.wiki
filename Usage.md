@@ -46,7 +46,7 @@
             "name": "",
             "details": "",
             "state": "",
-            "link": "",
+            "link": "THE LINK OF YOUR TWITCH CHANNEL",
     
             "largeimage" : "",
             "largeimagetext" : "",
