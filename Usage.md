@@ -7,12 +7,12 @@
 
         "game": {
 
-            "applicationid": "Your_developer_application_client_id_goes_here",
-            "name": "the title",
+            "applicationid": "Your_developer_application_client_id_goes_here", // required
+            "name": "the title", // required // required
             "details": "First_row_below_title",
             "state": "Second_row_below_title",
 
-            "largeimage": "Large_image_to_the_left_of_content",
+            "largeimage": "Large_image_to_the_left_of_content", // required
             "largeimagetext" : "Text_shown_on_large_image_hover",
 
             "smallimage": "Small_image_to_the_left_of_content",
