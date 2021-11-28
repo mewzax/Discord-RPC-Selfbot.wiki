@@ -8,7 +8,7 @@
         "game": {
 
             "applicationid": "Your_developer_application_client_id_goes_here", // required
-            "name": "the title", // required // required
+            "name": "the title", // required
             "details": "First_row_below_title",
             "state": "Second_row_below_title",
 
