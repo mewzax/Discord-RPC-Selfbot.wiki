@@ -11,7 +11,7 @@ Once you log into your UptimeRobot account.
 Go to Dashboard (default screen for uptimerobot is dashboard)
 To add new link. Click Add New Monitor
 
-https://storage.googleapis.com/replit/images/1543700457952_b004f02b1fcc5c4ebbfd9dd4ac6e72a3.pn
+![1](https://storage.googleapis.com/replit/images/1543700457952_b004f02b1fcc5c4ebbfd9dd4ac6e72a3.pn)
 
 Once you click that.
 This Screen will popup
