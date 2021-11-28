@@ -47,7 +47,8 @@ I suggest you add alert notify
 Now click Create Monitor
 You have successfully created a monitor. Now your server will stay online, even if you're not running your code.
 
-On your dashboard, your monitor will appear.
+On your dashboard, your monitor will appear:
+
 ![6](https://storage.googleapis.com/replit/images/1543700707091_8c6114aceaff448ed37a28029da8d3c1.pn)
 
 as you see, it showing that your server is down.
