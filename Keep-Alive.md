@@ -14,7 +14,8 @@ To add new link. Click Add New Monitor
 ![1](https://storage.googleapis.com/replit/images/1543700457952_b004f02b1fcc5c4ebbfd9dd4ac6e72a3.pn)
 
 Once you click that.
-This Screen will popup
+This Screen will popup:
+
 ![2](https://storage.googleapis.com/replit/images/1543700591609_6372ec32f20a3b9e698c6d17065608ed.pn)
 
 Now Select Monitor type HTTP(s).
