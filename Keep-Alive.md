@@ -1,15 +1,13 @@
 Uptime Robot is all about helping you to keep your websites up. It monitors your websites every 5 minutes and alerts you if your sites are down.
 
-its 100% free
-It will keep your server up until your server ran into problems.
-
-For more info click here
+>>> its 100% free
+>>> It will keep your server up until your server ran into problems.
 
 UptimeRobot setup
 Once you log into your UptimeRobot account.
 
-Go to Dashboard (default screen for uptimerobot is dashboard)
-To add new link. Click Add New Monitor
+>>> Go to Dashboard (default screen for uptimerobot is dashboard)
+>>> To add new link. Click Add New Monitor
 
 ![1](https://storage.googleapis.com/replit/images/1543700457952_b004f02b1fcc5c4ebbfd9dd4ac6e72a3.pn)
 
@@ -20,7 +18,7 @@ This Screen will popup:
 
 Now Select Monitor type HTTP(s).
 
-Make sure type is HTTP(s) not ping or other
+>>> Make sure type is HTTP(s) not ping or other
 
 Now details popped up
 like these
@@ -30,7 +28,7 @@ like these
 For Friendly Name enter what would you like to call your Monitor.
 For URL (or IP) enter your web server link.
 
-if you're using repl, it should look like this https://your-repl-name.your-username.repl.co, but with your repl name.
+>>> if you're using repl, it should look like this https://your-repl-name.your-username.repl.co, but with your repl name.
 
 For Monitoring Interval, I'll suggest leaving it to the default value.
 
@@ -41,10 +39,10 @@ Now if you have all the info done. your page should look like this
 Now you also have this box:
 ![5](https://storage.googleapis.com/replit/images/1543700789533_ce469a1259ce37bfa15f40f05c22911c.pn)
 
-This means that if you select this, and your server is down or ran into any problems. UptimeRobot will alert you by sending an email.
+>>> This means that if you select this, and your server is down or ran into any problems. UptimeRobot will alert you by sending an email.
 I suggest you add alert notify
 
-Now click Create Monitor
+Now click **Create Monitor**
 You have successfully created a monitor. Now your server will stay online, even if you're not running your code.
 
 On your dashboard, your monitor will appear:
