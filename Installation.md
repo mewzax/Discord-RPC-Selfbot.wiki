@@ -1,1 +1,8 @@
-Welcome to the Discord-Selfbot-RPC wiki!
+- Fork the project
+- Go to https://www.replit.com
+- Create an account
+- Fork your project at https://replit.com/github
+- Edit config.json
+- Go to "Secrets environment variables"
+- Create the variable TOKEN and put your token
+- RUN
