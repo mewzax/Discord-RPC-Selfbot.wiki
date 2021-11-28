@@ -21,7 +21,7 @@ Once you have done that you can start adding images for your Rich Presence
 
 <img src="https://media.discordapp.net/attachments/729888976315613327/835036813776125972/done.png" alt="Logo" width="243" height="53">
 
-### Host on Replit:
+### Host on Replit
 - Fork the repo
 - Go to https://www.replit.com
 - Create an account
