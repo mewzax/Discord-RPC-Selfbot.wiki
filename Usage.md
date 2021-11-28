@@ -41,13 +41,13 @@
 
         "twitch": {
                 
-            "applicationID": "",
-            "name": "",
+            "applicationID": "", // required
+            "name": "", // required
             "details": "",
             "state": "",
-            "link": "THE LINK OF YOUR TWITCH CHANNEL",
+            "link": "THE LINK OF YOUR TWITCH CHANNEL", // required
     
-            "largeimage" : "",
+            "largeimage" : "", // required
             "largeimagetext" : "",
     
             "smallimage" : "",
