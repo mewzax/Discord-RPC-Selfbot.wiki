@@ -1,4 +1,4 @@
-- Fork the project
+- Fork the repo
 - Go to https://www.replit.com
 - Create an account
 - Fork your project at https://replit.com/github
