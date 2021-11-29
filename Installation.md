@@ -14,7 +14,7 @@ Once you have done that you can start adding images for your Rich Presence
 
 **(excluding APP Name read above for info)**
 
-**(The image section in the `index.js` would be the name of the image you uploaded to your app on [Discord Delopers Portal](https://discord.com/developers/applications)**
+**(The image sections in the `config.json` would be the names of the images you uploaded to your app on [Discord Delopers Portal](https://discord.com/developers/applications)**
 
 <img src="https://media.discordapp.net/attachments/789007056244834304/835035612545155102/fix.png" alt="Logo" width="278" height="409">
 
