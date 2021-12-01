@@ -25,8 +25,8 @@ Once you have done that you can start adding images for your Rich Presence
 
 ### Host on Replit
 - Fork the repo
-<img src="https://docs.github.com/assets/images/help/repository/fork_button.jpg" alt="forkbutton">
-<br>
+<img src="https://docs.github.com/assets/images/help/repository/fork_button.jpg" alt="forkbutton" width="450">
+
 
 - Go to https://www.replit.com
 - Create an account
