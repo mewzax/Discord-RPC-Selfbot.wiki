@@ -1,4 +1,4 @@
-### Starring my repo 🗡️ 
+### Starring my repo :D 
 It's free and cool
 
 ### Setting up the Client ID
