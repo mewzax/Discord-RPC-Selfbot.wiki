@@ -7,16 +7,16 @@
 
         "game": {
 
-            "applicationid": "Your developer application client id", // required
+            "applicationID": "Your developer application client id", // required
             "name": "the title", // required
             "details": "First row below title",
             "state": "Second row below title",
 
-            "largeimage": "Large_image_to_the_left_of_content", // required
-            "largeimagetext" : "Text_shown_on_large_image_hover",
+            "LargeImageKey": "Large_image_to_the_left_of_content", // required
+            "LargeImageText" : "Text_shown_on_large_image_hover",
 
-            "smallimage": "Small_image_to_the_left_of_content",
-            "smallimagetext" : "Text_shown_on_large_image_hover",
+            "SmallImageKey": "Small_image_to_the_left_of_content",
+            "SmallImageText" : "Text_shown_on_large_image_hover",
 
             "startTimestamp" : "Optional_epoch_start_timestamp_without_quotes",
             "endTimestamp" : "Optional_epoch_end_timestamp_without_quotes"
@@ -28,11 +28,11 @@
             "details": "",
             "state": "",
 
-            "largeimage" : "spotify:f2ed07272dec9cfc3b6805e9c59eac3391a59bed", //you must use spotify images 
-            "largeimagetext" : "", 
+            "LargeImageKey" : "spotify:f2ed07272dec9cfc3b6805e9c59eac3391a59bed", //you must use spotify images 
+            "LargeImageText" : "", 
 
-            "smallimage" : "spotify:f2ed07272dec9cfc3b6805e9c59eac3391a59bed", //to get spotify images follow tuto
-            "smallimagetext" : "",
+            "SmallImageKey" : "spotify:f2ed07272dec9cfc3b6805e9c59eac3391a59bed", //to get spotify images follow tuto
+            "SmallImageText" : "",
 
             "startTimestamp" : "",
             "endTimestamp" : ""
@@ -47,11 +47,11 @@
             "state": "",
             "link": "THE LINK OF YOUR TWITCH CHANNEL", // required
     
-            "largeimage" : "", // required
-            "largeimagetext" : "",
+            "LargeImageKey" : "", // required
+            "LargeImageText" : "",
     
-            "smallimage" : "",
-            "smallimagetext" : "",
+            "SmallImageKey" : "",
+            "SmallImageText" : "",
     
             "startTimestamp" : "",
             "endTimestamp" : ""
