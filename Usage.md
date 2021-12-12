@@ -11,25 +11,25 @@
         "details": "", // first row below title
         "state": "", // second row below title
 
-        "largeImageKey": "", // the 
-        "largeImageText": "",
+        "largeImageKey": "", // the large icon key (https://discord.com/developers/applications)
+        "largeImageText": "", // the large icon text
 
-        "smallImageKey": "",
-        "smallImageText": "",
-        "startTimestamp": "",
-        
-        "endTimestamp": ""
+        "smallImageKey": "", // the small icon key (https://discord.com/developers/applications)
+        "smallImageText": "", // the small icon text
+
+        "startTimestamp": "", // use a number without quotes
+        "endTimestamp": "" // same
       },
 
       "spotify": {
         "details": "",
         "state": "",
 
-        "largeImageKey": "",
+        "largeImageKey": "spotify:f2ed07272dec9cfc3b6805e9c59eac3391a59bed", // use a spotify image like this
         "largeImageText": "",
 
-        "smallImageKey": "",
-        "smallImageText": "",
+        "smallImageKey": "spotify:f2ed07272dec9cfc3b6805e9c59eac3391a59bed", // follow https://github.com/slowwdev/Discord-Selfbot-RPC/wiki/Spotify-API
+        "smallImageText": "", // text
 
         "startTimestamp": "",
         "endTimestamp": ""
@@ -40,7 +40,7 @@
         "name": "",
         "details": "",
         "state": "",
-        "link": "",
+        "link": "https://twitch.tv/slowtv___", // your twitch profile link
 
         "largeImageKey": "",
         "largeImageText": "",
