@@ -1,63 +1,56 @@
 ```json5
 {
-    "mode": "spotify", //choose a mode between spotify, twitch or game
-    "status": "dnd", //choose a status between dnd, offline or idle
+    "mode": "", // choose a mode between game, spotify or twitch - required
+    "status": "", // choose a status between online, dnd or idle
 
-    "settings": { 
+    "settings": {
 
-        "game": {
+      "game": {
+        "applicationID": "", // your app id (https://discord.com/developers/applications) - required
+        "name": "", // your app name - required
+        "details": "", // first row below title
+        "state": "", // second row below title
 
-            "applicationID": "Your developer application client id", // required
-            "name": "the title", // required
-            "details": "First row below title",
-            "state": "Second row below title",
+        "largeImageKey": "", // the 
+        "largeImageText": "",
 
-            "LargeImageKey": "Large_image_to_the_left_of_content", // required
-            "LargeImageText" : "Text_shown_on_large_image_hover",
+        "smallImageKey": "",
+        "smallImageText": "",
+        "startTimestamp": "",
+        
+        "endTimestamp": ""
+      },
 
-            "SmallImageKey": "Small_image_to_the_left_of_content",
-            "SmallImageText" : "Text_shown_on_large_image_hover",
+      "spotify": {
+        "details": "",
+        "state": "",
 
-            "startTimestamp" : "Optional_epoch_start_timestamp_without_quotes",
-            "endTimestamp" : "Optional_epoch_end_timestamp_without_quotes"
+        "largeImageKey": "",
+        "largeImageText": "",
 
-        },
+        "smallImageKey": "",
+        "smallImageText": "",
 
-        "spotify": {
+        "startTimestamp": "",
+        "endTimestamp": ""
+      },
 
-            "details": "",
-            "state": "",
+      "twitch": {
+        "applicationID": "",
+        "name": "",
+        "details": "",
+        "state": "",
+        "link": "",
 
-            "LargeImageKey" : "spotify:f2ed07272dec9cfc3b6805e9c59eac3391a59bed", //you must use spotify images 
-            "LargeImageText" : "", 
+        "largeImageKey": "",
+        "largeImageText": "",
 
-            "SmallImageKey" : "spotify:f2ed07272dec9cfc3b6805e9c59eac3391a59bed", //to get spotify images follow tuto
-            "SmallImageText" : "",
+        "smallImageKey": "",
+        "smallImageText": "",
 
-            "startTimestamp" : "",
-            "endTimestamp" : ""
-
-        },
-
-        "twitch": {
-                
-            "applicationID": "", // required
-            "name": "", // required
-            "details": "",
-            "state": "",
-            "link": "THE LINK OF YOUR TWITCH CHANNEL", // required
-    
-            "LargeImageKey" : "", // required
-            "LargeImageText" : "",
-    
-            "SmallImageKey" : "",
-            "SmallImageText" : "",
-    
-            "startTimestamp" : "",
-            "endTimestamp" : ""
-
-        }
-  
+        "startTimestamp": "",
+        "endTimestamp": ""
+      }
     }
-}
+  }
 ```
