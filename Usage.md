@@ -9,8 +9,8 @@
             "applicationID": "", follow https://github.com/slowwdev/Discord-Selfbot-RPC/wiki/Installation
             "state": "", // first row below title
             "details": "", // second row below title
-            "largeImageKey": "", key of image https://github.com/slowwdev/Discord-Selfbot-RPC/wiki/Installation
-            "largeImageText": "", when hover what text to show
+            "largeImageKey": "", // key of image https://github.com/slowwdev/Discord-Selfbot-RPC/wiki/Installation
+            "largeImageText": "", // when hover what text to show
             "startTimestamp": "", // remember to use a number WITHOUT STRINGS and an Epoch value https://www.epochconverter.com
         },
         "twitch": {
@@ -26,7 +26,7 @@
         "spotify": {
             "name": "",
             "details": "",
-            "largeImageKey": "",
+            "largeImageKey": "", // use SPOTIFY images
             "largeImageText": "",
             "starTimestamp: "",
         }
