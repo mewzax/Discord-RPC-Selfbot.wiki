@@ -26,7 +26,7 @@
         "spotify": {
             "name": "",
             "details": "",
-            "largeImageKey": "", // use SPOTIFY images
+            "largeImageKey": "", // use SPOTIFY images https://github.com/slowwdev/Discord-Selfbot-RPC/wiki/Spotify-API
             "largeImageText": "",
             "starTimestamp: "",
         }
