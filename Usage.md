@@ -1,7 +1,7 @@
 ```json5
 {
-    "mode": "",
-    "status": "",
+    "mode": "", // use spotify game or twitch
+    "status": "", // use dnd online or idle
 
     "settings": {
         "game": {
@@ -9,7 +9,9 @@
             "applicationID": "",
             "state": "",
             "details": "",
-            "largeImageKey": ""
+            "largeImageKey": "",
+            "largeImageText": "",
+            "startTimestamp": "", // remember to use a number WITHOUT STRINGS and an Epoch value https://www.epochconverter.com
         },
         "twitch": {
             "name": "",
@@ -17,13 +19,16 @@
             "url": "",
             "state": "",
             "details": "",
-            "largeImageKey": ""
+            "largeImageKey": "",
+            "largeImageText: "",
+            "starTimestamp: "", 
         },
         "spotify": {
             "name": "",
             "details": "",
             "largeImageKey": "",
-            "largeImageText": ""
+            "largeImageText": "",
+            "starTimestamp: "",
         }
     }
 }
