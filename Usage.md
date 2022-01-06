@@ -11,7 +11,7 @@
             "details": "", // second row below title
             "largeImageKey": "", // key of image https://github.com/slowwdev/Discord-Selfbot-RPC/wiki/Installation
             "largeImageText": "", // when hover what text to show
-            "startTimestamp": "", // remember to use a number WITHOUT STRINGS and an Epoch value https://www.epochconverter.com
+            "startTimestamp": "", // remember to use a number WITHOUT QUOTES and an Epoch value https://www.epochconverter.com
         },
         "twitch": {
             "name": "",
