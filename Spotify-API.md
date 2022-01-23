@@ -5,17 +5,11 @@
 - Push GET TOKEN button
 - Autorize the app to get your token
 - Push TRY IT button
-- Copy the URL you obtain in:
-```
-[
-  {
-    "height": null,
-    "url": "YOUR URL",
-    "width": null
-  }
-]
-```
-- Use in the config file: 
+- Copy the end of the URL like here:
+
+![test](https://cdn.discordapp.com/attachments/899706411355881524/934768476906721280/Capture_decran_2022-01-23_121553.png)
+
+- Use it in the config file: 
 ```json5
 largeimage: "spotify:YOUR-URL"
 ```
