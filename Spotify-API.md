@@ -11,5 +11,5 @@
 
 - Use it in the config file: 
 ```json5
-largeimage: "spotify:YOUR-URL"
+largeImageKey: "spotify:YOUR-URL"
 ```
