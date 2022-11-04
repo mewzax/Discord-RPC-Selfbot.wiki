@@ -2,7 +2,7 @@
 It's free and cool :D 
  
 ### Setting up the Client ID
-- Create an app on [Discord Delopers Portal](https://discord.com/developers/applications)
+- Create an app on [Discord Devlopers Portal](https://discord.com/developers/applications)
 - Go to OAuth2 and copy the CLIENT ID
 - Open `config.json` replace where it says `applicationID` at the bottom with the Client ID you copied
 
