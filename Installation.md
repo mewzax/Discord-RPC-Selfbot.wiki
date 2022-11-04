@@ -8,7 +8,7 @@ It's free and cool :D
 
 ### Adding Images
 Once you have done that you can start adding images for your Rich Presence
-- Navigate back to the [Discord Delopers Portal](https://discord.com/developers/applications)
+- Navigate back to the [Discord Devlopers Portal](https://discord.com/developers/applications)
 - Press Rich Presence in your application then 
 - Click Art Assets then scroll down and you will see Add Image(s) 
 - Click that then chose an image and name
@@ -16,7 +16,7 @@ Once you have done that you can start adding images for your Rich Presence
 
 **(excluding APP Name read above for info)**
 
-**(The image sections in the `config.json` would be the names of the images you uploaded to your app on [Discord Delopers Portal](https://discord.com/developers/applications)**
+**(The image sections in the `config.json` would be the names of the images you uploaded to your app on [Discord Devlopers Portal](https://discord.com/developers/applications)**
 
 <img src="https://media.discordapp.net/attachments/789007056244834304/835035612545155102/fix.png" alt="Logo" width="278" height="409">
 
